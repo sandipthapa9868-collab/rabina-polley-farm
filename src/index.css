@@ -1,0 +1,58 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+
+  --color-green-50: #f0fdf4;
+  --color-green-100: #dcfce7;
+  --color-green-300: #86efac;
+  --color-green-700: #15803d;
+  --color-green-800: #166534;
+  --color-green-900: #14532d;
+  
+  --color-red-50: #fef2f2;
+  --color-red-600: #dc2626;
+  
+  --color-slate-50: #f8fafc;
+  --color-slate-100: #f1f5f9;
+  --color-slate-200: #e2e8f0;
+  --color-slate-400: #94a3b8;
+  --color-slate-500: #64748b;
+  --color-slate-600: #475569;
+  --color-slate-800: #1e293b;
+}
+
+@layer base {
+  body {
+    @apply bg-slate-50 text-slate-800 antialiased font-sans;
+  }
+}
+
+.glass-nav {
+  @apply sticky top-0 z-50 bg-white border-b border-slate-100;
+}
+
+.btn-primary {
+  @apply bg-green-700 text-white px-6 py-2.5 rounded-full text-sm font-semibold hover:bg-green-800 transition-all shadow-sm active:scale-95 text-center;
+}
+
+.btn-secondary {
+  @apply bg-white text-slate-600 border border-slate-200 px-6 py-2.5 rounded-full text-sm font-semibold hover:bg-slate-50 transition-all active:scale-95 text-center;
+}
+
+.section-container {
+  @apply max-w-7xl mx-auto px-6 lg:px-12 py-16;
+}
+
+.card-minimal {
+  @apply bg-white p-6 rounded-2xl shadow-sm border border-slate-100 transition-all duration-300 hover:shadow-md;
+}
+
+.badge-red {
+  @apply bg-red-600 text-white text-[10px] uppercase tracking-widest px-3 py-1 rounded-full font-bold w-fit;
+}
+
+.section-label {
+  @apply text-green-800 font-bold mb-3 flex items-center gap-2 uppercase text-xs tracking-widest;
+}
